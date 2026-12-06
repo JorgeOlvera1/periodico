@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block titulo %}Acceso denegado{% endblock titulo %}
+
+{% block contenido %}
+    <div class="alert alert-danger" role="alert">
+        <h4 class="alert-heading">Acceso denegado (403)</h4>
+        <p>No tienes permiso para realizar esta acción.</p>
+        <hr>
+        <a class="btn btn-outline-danger" href="{% url 'articulo_lista' %}">Ver los artículos</a>
+    </div>
+{% endblock contenido %}
